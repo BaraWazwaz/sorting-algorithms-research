@@ -1,0 +1,50 @@
+# File Hierarchy
+
+```
+sorting-algorithm-research/
+	src/
+		data/
+			01-numerical/
+				generate.cpp
+				001.txt
+				002.txt
+				...
+			02-string/
+				generate.cpp
+				001-txt
+				002-txt
+				...
+			...
+		include/
+			benchmark.hpp
+			bubble.cpp
+			insertion.cpp
+			...
+		tests/
+			benchmark.cpp
+			bubble.cpp
+			insertion.cpp
+			...
+		out/
+			main.exe
+			data/
+				01-numerical.exe
+				02-string.exe
+				...
+			test/
+				benchmark.exe
+				bubble.exe
+				insertions.exe
+				...
+		main.cpp
+		CMakeLists.txt
+	scripts/
+		test.sh
+		generate.sh
+		run.sh
+		...
+	README.md
+	ARCHITECTURE.md
+	LICENSE.md
+```
+
