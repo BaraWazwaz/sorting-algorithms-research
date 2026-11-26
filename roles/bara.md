@@ -17,7 +17,7 @@ configuration.
 The experiment compares iterative Insertion Sort with iterative
 bottom-up Merge Sort.
 
--   C++17; GNU GCC; CMake; Release build with `-O2`.
+-   C++20; GNU GCC; CMake; Release build with `-O2`.
 -   Native Windows 10 execution; no Docker.
 -   CPU: Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz (reported at 2.71
     GHz).
@@ -104,7 +104,7 @@ full-run result.
 -   Verify sorted order and preservation of all input elements.
 -   Keep tests separate from benchmark timing.
 -   Integrate tests with CTest where practical.
--   Configure CMake for C++17 and GNU GCC Release `-O2`.
+-   Configure CMake for C++20 and GNU GCC Release `-O2`.
 -   Maintain `build.bat`, `test.bat`, and `run.bat`.
 -   Run correctness tests and a small pilot before the full experiment.
 -   Record exact GCC and CMake versions and available RAM.

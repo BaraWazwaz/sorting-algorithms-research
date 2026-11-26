@@ -67,6 +67,7 @@ sorting-research/
 │   ├── ibrahem.md
 │   └── osama.md
 ├── CMakeLists.txt
+├── REFERENCES.md
 ├── README.md
 ├── ARCHITECTURE.md
 ├── LICENSE
@@ -340,7 +341,7 @@ arrangements are `random`, `ascending`, and `descending`.
 
 ## 7. Build and platform
 
--   C++17.
+-   C++20.
 -   GNU GCC.
 -   CMake.
 -   Windows 10, native execution.

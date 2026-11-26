@@ -44,7 +44,7 @@ Merge Sort.
 
 ### Environment
 
--   C++17.
+-   C++20.
 -   GNU GCC.
 -   CMake.
 -   Release build with `-O2`.

@@ -1,0 +1,25 @@
+Algorithm,Input Size,Input Order,Repetition Index,Seed,Average Time (ns)
+insertion,10,random,1,100001,138.700
+merge,10,random,1,100001,352.650
+insertion,10,ascending,1,100001,56.200
+merge,10,ascending,1,100001,344.250
+insertion,10,descending,1,100001,113.550
+merge,10,descending,1,100001,295.200
+insertion,10,random,2,100002,135.350
+merge,10,random,2,100002,298.200
+insertion,10,ascending,2,100002,52.150
+merge,10,ascending,2,100002,273.350
+insertion,10,descending,2,100002,95.850
+merge,10,descending,2,100002,202.800
+insertion,100,random,1,101001,6418.700
+merge,100,random,1,101001,2752.650
+insertion,100,ascending,1,101001,250.150
+merge,100,ascending,1,101001,1803.750
+insertion,100,descending,1,101001,11102.350
+merge,100,descending,1,101001,1783.800
+insertion,100,random,2,101002,2717.900
+merge,100,random,2,101002,2258.000
+insertion,100,ascending,2,101002,530.950
+merge,100,ascending,2,101002,2188.250
+insertion,100,descending,2,101002,4452.250
+merge,100,descending,2,101002,1851.900

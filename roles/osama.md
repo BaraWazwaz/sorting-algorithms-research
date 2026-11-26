@@ -33,7 +33,7 @@ Merge Sort.
 -   CSV schema:
     `Algorithm,Input Size,Input Order,Repetition Index,Seed,Average Time (ns)`.
 
-The environment is C++17, GNU GCC, CMake, Release `-O2`, native Windows
+The environment is C++20, GNU GCC, CMake, Release `-O2`, native Windows
 10, with `std::chrono::steady_clock`. Do not infer results from
 theoretical complexity; use the validated measurements.
 

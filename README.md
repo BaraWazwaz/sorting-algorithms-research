@@ -1,6 +1,6 @@
 # Which Sorting Algorithm Is Faster on Small Inputs?
 
-A reproducible C++17 benchmark comparing **iterative Insertion Sort**
+A reproducible C++20 benchmark comparing **iterative Insertion Sort**
 and **iterative bottom-up Merge Sort** across small input sizes and
 three input arrangements.
 
@@ -94,13 +94,14 @@ after collection.
 
 | Property         | Agreed configuration                                           |
 |:-----------------|:---------------------------------------------------------------|
-| Language         | C++17                                                          |
-| Compiler         | GNU GCC                                                        |
-| Build system     | CMake                                                          |
-| Optimization     | Release,            `-O2`                                      |
+| Language         | C++20                                                          |
+| Compiler         | GNU GCC (g++ 16.1.0, MSYS2 UCRT64)                             |
+| Build system     | CMake 4.3.4 (MinGW Makefiles, GNU Make 4.4.1)                  |
+| Optimization     | Release, `-O2`                                                 |
 | Execution        | Native Windows; no Docker                                      |
 | Operating system | Windows 10                                                     |
 | CPU              | Intel(R) Core(TM) i5-7300U CPU @2.60GHz (reported at 2.71 GHz) |
+| Available RAM    | 15.88 GiB (17,055,113,216 bytes)                               |
 | Timer            | `std::chrono::steady_clock`                                    |
 | Analysis         | Python; primarily pandas and Matplotlib                        |
 
@@ -150,6 +151,7 @@ sorting-research/
 │   ├── ibrahem.md
 │   └── osama.md
 ├── CMakeLists.txt
+├── REFERENCES.md
 ├── README.md
 ├── ARCHITECTURE.md
 ├── LICENSE

@@ -27,7 +27,7 @@ The experiment uses:
 -   100 repetitions and 1,000 sorting operations per timed batch.
 -   Two execution-order passes, with the order reversed on the second
     pass.
--   C++17, GNU GCC, CMake, Release `-O2`, native Windows 10 execution.
+-   C++20, GNU GCC, CMake, Release `-O2`, native Windows 10 execution.
 -   `std::chrono::steady_clock`.
 
 The algorithms must be stable. The benchmark uses unique values, so it
