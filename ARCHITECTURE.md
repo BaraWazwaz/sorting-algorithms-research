@@ -352,14 +352,21 @@ Record exact compiler and CMake versions and available RAM in experiment
 metadata. CMake generator selection depends on the installed toolchain;
 do not assume a particular MinGW or Makefiles installation.
 
-## 8. Ownership and change control
+## 8. Team contributions and change control
 
-| Area | Owner (en) | Owner (ar) |
-|:-----|:-----------|:-----------|
-| Research Scope and Architectural Design Decisions, C++ source, headers, tests, benchmark, CMake, and Windows C++ scripts | Bara | براء |
-| Literature, Introduction, Related Work, references, README, architecture documentation | Alaa | علاء |
-| Methodology, environment record, reproducibility checklist | Ibrahem | إبراهيم |
-| Python analysis, validation, figures, results sections, abstract, final paper assembly | Osama | أسامة |
+| Work area | Contributor lead |
+|:-----------|:-----------------|
+| C++ implementation, tests, benchmark, build integration | Bara |
+| Literature, paper background, references, repository documentation | Alaa |
+| Methodology and reproducibility record | Ibrahem |
+| Data validation, analysis, figures, results, and paper assembly | Osama |
+
+These leads coordinate work and share context with the team. Contributors
+can raise issues or propose changes across areas; coordinate shared
+interfaces and changes that affect another contributor's work. Changes
+to agreed experimental settings or the raw CSV schema require team
+agreement. Preserve raw measurements and report data concerns rather
+than silently changing them.
 
 ## 9. Non-goals
 
