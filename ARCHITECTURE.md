@@ -341,16 +341,15 @@ arrangements are `random`, `ascending`, and `descending`.
 
 ## 7. Build and platform
 
--   C++20.
--   GNU GCC.
--   CMake.
--   Windows 10, native execution.
+-   Native Windows 10, 64-bit.
+-   Intel Core i5-7300U at 2.60 GHz (reported at 2.71 GHz); 16.0 GB RAM
+    (15.9 GB usable); 238 GB WDC PC SN530 SSD
+    (128 MB); x64-based system with 10-point touch support.
+-   C++20; GNU GCC 16.1.0 (MSYS2 UCRT64); CMake 4.3.4; GNU Make 4.4.1;
+    MinGW Makefiles generator.
 -   Release build with `-O2`.
 -   `std::chrono::steady_clock`.
-
-Record exact compiler and CMake versions and available RAM in experiment
-metadata. CMake generator selection depends on the installed toolchain;
-do not assume a particular MinGW or Makefiles installation.
+-   Full benchmark run date: 26 November 2026.
 
 ## 8. Team contributions and change control
 

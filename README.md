@@ -18,6 +18,25 @@ How do input size and input order affect the measured execution time of these al
 
 Both implementations are iterative and stable. The experiment uses unique values, so it does not measure stability with duplicate keys. The protocol produces 4,200 CSV data rows (plus a header) across 8,400 timed batches.
 
+## Benchmark environment
+
+The full benchmark run used this Windows desktop. These specifications provide context for the measurements; the device and product IDs are not needed for reproduction.
+
+| Item | Specification |
+|:--|:--|
+| Operating system | Windows 10, 64-bit |
+| Processor | Intel Core i5-7300U, 2.60 GHz (reported at 2.71 GHz) |
+| Memory | 16.0 GB (15.9 GB usable) |
+| System type | x64-based processor |
+| Benchmark Date | 26 November 2026 |
+| Compiler | GNU GCC 16.1.0 (MSYS2 UCRT64) |
+| Build system | CMake 4.3.4; GNU Make 4.4.1; MinGW Makefiles |
+| Language | C++20 |
+| Build Mode | Release, `-O2` |
+| Timer | `std::chrono::steady_clock` |
+
+The device ID and Windows product ID are intentionally excluded because they are unique identifiers and do not help reproduce the experiment.
+
 ## Current progress
 
 The C++ algorithms, dataset generator, benchmark runner, output writer, CMake build, and correctness tests are present. Windows batch scripts support build, test, pilot, and full runs. `results/raw/benchmark_results.csv` currently contains 4,200 data rows; `results/raw/pilot_results.csv` is also present. Analysis scripts, processed summaries, and figures are not yet in the repository. Validate the raw file before using it for claims or paper results.

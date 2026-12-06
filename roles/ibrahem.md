@@ -16,7 +16,7 @@ Each timed batch contains 1,000 sorts. Two passes reverse algorithm order, and p
 ## Responsibilities
 
 - Draft the methodology section: algorithms, data, sizes/orders, seed policy, repetitions, batch size, run order, timing boundaries, averaging, and CSV output.
-- Maintain a concise run record with confirmed OS, hardware, compiler/CMake versions, build flags, timer, seed policy, and run date. Mark unknown details pending rather than guessing.
+- Maintain a concise run record with OS, hardware, compiler/CMake versions, build flags, timer, seed policy, and run date. Confirm the versions used for each final run rather than assuming the configured versions were used.
 - Check correctness and reproducibility records against the code and raw output; report mismatches to the team before the paper relies on them.
 - Explain the protocol to Osama so paired comparisons and reported measurements use the correct definitions.
 
