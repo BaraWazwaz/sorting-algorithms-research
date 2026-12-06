@@ -39,7 +39,7 @@ The device ID and Windows product ID are intentionally excluded because they are
 
 ## Current progress
 
-The C++ algorithms, dataset generator, benchmark runner, output writer, CMake build, and correctness tests are present. Windows batch scripts support build, test, pilot, and full runs. `results/raw/benchmark_results.csv` currently contains 4,200 data rows; `results/raw/pilot_results.csv` is also present. A validated figure-generation workflow is available; generated figures and processed summaries should be reviewed before being used in paper claims.
+The C++ algorithms, dataset generator, benchmark runner, output writer, CMake build, and correctness tests are present. Windows batch scripts support build, test, pilot, and full runs. `results/raw/benchmark_results.csv` currently contains 4,200 data rows; `results/raw/pilot_results.csv` is also present. A figure-generation workflow is available; validate raw measurements separately before using plots in paper claims.
 
 ## Build and run (Windows)
 
@@ -63,7 +63,7 @@ python -m pip install numpy matplotlib
 bash scripts/figures.sh
 ```
 
-This reads `results/raw/benchmark_results.csv` and writes PNG/PDF figures plus a report to `analysis/figures/`. To plot another CSV, pass its path to the script. See [`analysis/README.md`](analysis/README.md) for the checks, outputs, and interpretation.
+This reads `results/raw/benchmark_results.csv` and writes three PNG figures to `analysis/figures/`. To plot another CSV, pass its path to the script. The plotting step does not validate the data; validate raw measurements separately before using figures in the paper. See [`analysis/README.md`](analysis/README.md) for output descriptions and interpretation.
 
 ## Repository map
 
@@ -73,8 +73,8 @@ This reads `results/raw/benchmark_results.csv` and writes PNG/PDF figures plus a
 - `results/raw/`: original benchmark CSV files; preserve them unchanged.
 - `results/processed/`: intended location for derived tables.
 - `analysis/`: figure-generation source, documentation, and outputs.
-- `analysis/src/plot_benchmark.py`: validates the raw benchmark CSV and generates figures.
-- `analysis/figures/`: generated PNG/PDF figures and report.
+- `analysis/src/plot_benchmark.py`: reads the raw benchmark CSV and generates figures.
+- `analysis/figures/`: generated PNG figures.
 - `dump/`: generated sorted outputs, excluded from version control.
 - `roles/`: team responsibilities and handoffs.
 - [`ARCHITECTURE.md`](ARCHITECTURE.md): module boundaries and data flow.

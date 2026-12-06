@@ -218,13 +218,12 @@ Python analysis is independent of the C++ executable. The current figure
 workflow is implemented in `analysis/src/plot_benchmark.py` and launched
 through `scripts/figures.sh`.
 
--   `plot_benchmark.py`: checks the full raw CSV and matched pairs, then
-    creates median runtime, timing distribution, and paired-ratio plots
-    with a Markdown report.
--   `figures/`: generated PNG/PDF charts and the report.
+-   `plot_benchmark.py`: reads the raw CSV and creates median runtime,
+    timing distribution, and paired-ratio plots.
+-   `figures/`: generated PNG charts.
 
-The figure workflow retains all observations and reports descriptive
-results only. It does not perform inferential tests.
+The figure workflow reads the raw CSV and generates PNGs only. It does
+not validate data, create reports or PDFs, or perform inferential tests.
 
 ### `scripts/`
 

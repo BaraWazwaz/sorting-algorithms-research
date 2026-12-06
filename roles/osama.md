@@ -16,7 +16,7 @@ The benchmark compares iterative Insertion Sort and bottom-up Merge Sort across 
 - Validate columns, labels, sizes, arrangements, repetition coverage, finite timings, duplicate keys, and matching seed/repetition pairs before analysis. Report problems; do not silently edit or discard raw rows.
 - Produce documented descriptive statistics (mean, median, quartiles, standard deviation, and IQR) and paired comparisons with a clearly stated formula and direction.
 - Use a consistent quartile method. Claim statistical significance only when an appropriate inferential test has been performed and reported.
-- Create readable comparisons by input order and size, including distribution plots. Maintain figure-generation code in `analysis/src/`, figures and the generated report in `analysis/figures/`, and derived tables in `results/processed/`.
+- Create readable comparisons by input order and size, including distribution plots. Maintain figure-generation code in `analysis/src/`, generated PNGs in `analysis/figures/`, and derived tables in `results/processed/`.
 - Draft results, discussion, conclusion/limitations, and the 100–150-word abstract after findings are stable.
 - Assemble the IEEE-style paper and check citations, figure/table references, units, and consistency. Ask the implementation and methodology contributors to verify claims in their areas.
 
