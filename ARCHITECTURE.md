@@ -52,15 +52,14 @@ sorting-research/
 │   ├── raw/
 │   └── processed/
 ├── analysis/
-│   ├── scripts/
-│   │   ├── statistics.py
-│   │   └── visualization.py
+│   ├── src/
+│   │   └── plot_benchmark.py
 │   └── figures/
 ├── scripts/
 │   ├── build.bat
 │   ├── test.bat
 │   ├── run.bat
-│   └── analyze.bat
+│   └── figures.sh
 ├── roles/
 │   ├── bara.md
 │   ├── alaa.md
@@ -213,27 +212,28 @@ Expected data rows: 4,200, plus one header row.
 Stores derived tables, grouped summaries, and other analysis outputs.
 These must be reproducible from the raw CSV and must not replace it.
 
-### `analysis/scripts/` and `analysis/figures/`
+### `analysis/src/` and `analysis/figures/`
 
-Python analysis is independent of the C++ executable.
+Python analysis is independent of the C++ executable. The current figure
+workflow is implemented in `analysis/src/plot_benchmark.py` and launched
+through `scripts/figures.sh`.
 
--   `statistics.py`: validates and summarizes the CSV, calculates
-    descriptive statistics and paired comparisons.
--   `visualization.py`: generates plots from raw or processed data.
--   `figures/`: generated charts used in the research paper.
+-   `plot_benchmark.py`: checks the full raw CSV and matched pairs, then
+    creates median runtime, timing distribution, and paired-ratio plots
+    with a Markdown report.
+-   `figures/`: generated PNG/PDF charts and the report.
 
-Use a documented and consistent quartile convention. Save plots with
-clear labels, units, legends, and titles. Do not claim statistical
-significance without an appropriate test.
+The figure workflow retains all observations and reports descriptive
+results only. It does not perform inferential tests.
 
 ### `scripts/`
 
-Windows batch helpers:
+Windows batch helpers and the Bash figure-generation wrapper:
 
 -   `build.bat`: configure and build with CMake.
 -   `test.bat`: run CTest.
 -   `run.bat`: execute the benchmark.
--   `analyze.bat`: run Python analysis.
+-   `figures.sh`: run the figure generation workflow (Bash/Git Bash).
 
 Scripts should fail visibly when a command fails and should not silently
 overwrite raw results.

@@ -39,7 +39,7 @@ The device ID and Windows product ID are intentionally excluded because they are
 
 ## Current progress
 
-The C++ algorithms, dataset generator, benchmark runner, output writer, CMake build, and correctness tests are present. Windows batch scripts support build, test, pilot, and full runs. `results/raw/benchmark_results.csv` currently contains 4,200 data rows; `results/raw/pilot_results.csv` is also present. Analysis scripts, processed summaries, and figures are not yet in the repository. Validate the raw file before using it for claims or paper results.
+The C++ algorithms, dataset generator, benchmark runner, output writer, CMake build, and correctness tests are present. Windows batch scripts support build, test, pilot, and full runs. `results/raw/benchmark_results.csv` currently contains 4,200 data rows; `results/raw/pilot_results.csv` is also present. A validated figure-generation workflow is available; generated figures and processed summaries should be reviewed before being used in paper claims.
 
 ## Build and run (Windows)
 
@@ -54,14 +54,27 @@ scripts\run.bat full
 
 The scripts configure a Release build with `-O2`. The benchmark refuses to overwrite existing output unless `--force` is supplied, for example `scripts\run.bat full --force`. Review the output path before forcing a run.
 
+### Generate figures
+
+With Python 3, NumPy, Matplotlib, and Bash (including Git Bash on Windows), install the plotting dependencies and generate figures from the repository root:
+
+```bash
+python -m pip install numpy matplotlib
+bash scripts/figures.sh
+```
+
+This reads `results/raw/benchmark_results.csv` and writes PNG/PDF figures plus a report to `analysis/figures/`. To plot another CSV, pass its path to the script. See [`analysis/README.md`](analysis/README.md) for the checks, outputs, and interpretation.
+
 ## Repository map
 
 - `src/`, `include/`: algorithms, data generation, and benchmark implementation.
 - `tests/`: correctness tests.
-- `scripts/`: Windows build, test, and run helpers.
+- `scripts/`: Windows build/test/run helpers and the Bash figure wrapper.
 - `results/raw/`: original benchmark CSV files; preserve them unchanged.
 - `results/processed/`: intended location for derived tables.
-- `analysis/`: intended location for analysis scripts and figures.
+- `analysis/`: figure-generation source, documentation, and outputs.
+- `analysis/src/plot_benchmark.py`: validates the raw benchmark CSV and generates figures.
+- `analysis/figures/`: generated PNG/PDF figures and report.
 - `dump/`: generated sorted outputs, excluded from version control.
 - `roles/`: team responsibilities and handoffs.
 - [`ARCHITECTURE.md`](ARCHITECTURE.md): module boundaries and data flow.
