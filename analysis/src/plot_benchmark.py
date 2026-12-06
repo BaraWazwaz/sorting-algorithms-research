@@ -53,7 +53,7 @@ def save_figure(fig, output: Path, stem: str) -> None:
 
 
 def make_median_figure(groups, output: Path) -> None:
-    fig, axes = plt.subplots(1, 3, figsize=(15, 5), sharey=True)
+    fig, axes = plt.subplots(3, 1, figsize=(9, 13), sharey=True)
     for ax, order in zip(axes, ORDERS):
         for algorithm in ALGORITHMS:
             medians = [np.median(groups[(algorithm, size, order)]) for size in SIZES]
@@ -71,12 +71,12 @@ def make_median_figure(groups, output: Path) -> None:
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 0.01),
                ncol=2, frameon=False)
-    fig.tight_layout(rect=(0, 0.10, 1, 0.94))
+    fig.tight_layout(rect=(0, 0.05, 1, 0.97))
     save_figure(fig, output, "figure_1_median_runtime")
 
 
 def make_distribution_figure(groups, output: Path) -> None:
-    fig, axes = plt.subplots(1, 3, figsize=(17, 5.6), sharey=True)
+    fig, axes = plt.subplots(3, 1, figsize=(10, 14), sharey=True)
     locations = np.arange(len(SIZES))
     for ax, order in zip(axes, ORDERS):
         for algorithm, offset in [("insertion", -0.19), ("merge", 0.19)]:
@@ -103,7 +103,7 @@ def make_distribution_figure(groups, output: Path) -> None:
         loc="lower center", bbox_to_anchor=(0.5, 0.01), ncol=2, frameon=False,
     )
     fig.suptitle("Timing distributions across 100 repetitions")
-    fig.tight_layout(rect=(0, 0.10, 1, 0.94))
+    fig.tight_layout(rect=(0, 0.05, 1, 0.97))
     save_figure(fig, output, "figure_2_timing_distributions")
 
 

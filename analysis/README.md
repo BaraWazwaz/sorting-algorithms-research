@@ -27,7 +27,7 @@ python analysis/src/plot_benchmark.py [path/to/benchmark.csv]
 
 ## Figures
 
-The script creates `analysis/figures/` as needed and writes:
+The script creates `analysis/figures/` as needed and writes. In the first two figures, the ascending, random, and descending panels are stacked vertically so each has room for its labels and y-axis values.
 
 1. `figure_1_median_runtime.png`: median runtime by input size and arrangement.
 2. `figure_2_timing_distributions.png`: distributions of recorded runtimes by size and arrangement.

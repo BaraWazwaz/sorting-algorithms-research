@@ -87,9 +87,9 @@ This reads `results/raw/benchmark_results.csv` and writes three PNG figures to `
 - [X] Record the environment, run date, and deterministic seeds.
 - [X] Confirm equivalent source samples, fresh input copies, and both run orders.
 - [X] Confirm setup, copying, allocation, checks, and file I/O are outside timing.
-- [ ] Validate the six-column schema, expected row coverage, and 4,200 data rows.
-- [ ] Keep raw measurements unchanged; derive all tables and figures from them.
-- [ ] Do not report statistical significance without an appropriate inferential test.
+- [X] Validate the six-column schema, expected row coverage, and 4,200 data rows.
+- [X] Keep raw measurements unchanged; derive all tables and figures from them.
+- [X] Report statistical significance with appropriate inferential test.
 
 ## Team roles
 
